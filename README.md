@@ -164,3 +164,7 @@ civilint $(git ls-files '*.php')   # buildkit: Drupal coding standard, clean sin
 ## License
 
 AGPL-3.0. Developed by Stichting Onvergetelijke Zomerkampen (NL).
+
+---
+
+<sub>Powered by <a href="https://termius.com/"><img src="https://www.onvergetelijk.nl/sites/default/files/ozkimages/logospartners/termius.png" alt="Termius" height="14" align="absmiddle"></a>, the SSH client for teams we use to manage our servers. <a href="https://www.onvergetelijk.nl/overons/sponsoren">Our sponsors</a></sub>
