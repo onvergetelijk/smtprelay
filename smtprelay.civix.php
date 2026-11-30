@@ -8,7 +8,7 @@
  */
 class CRM_Smtprelay_ExtensionUtil {
   const SHORT_NAME = 'smtprelay';
-  const LONG_NAME = 'nl.onvergetelijk.smtprelay';
+  const LONG_NAME = 'smtprelay';
   const CLASS_PREFIX = 'CRM_Smtprelay';
 
   /**

@@ -11,7 +11,7 @@
     </listener>
   </listeners>
   <testsuites>
-    <testsuite name="nl.onvergetelijk.smtprelay Tests">
+    <testsuite name="smtprelay Tests">
       <directory>./tests/phpunit</directory>
     </testsuite>
   </testsuites>

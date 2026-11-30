@@ -1,4 +1,4 @@
-{crmScope extensionKey='nl.onvergetelijk.smtprelay'}
+{crmScope extensionKey='smtprelay'}
 <div class="crm-block crm-form-block">
   <p>{ts}Handshake with the relay: connect, authenticate, MAIL FROM and RCPT TO, then RSET. No message is sent (DATA is never issued).{/ts}</p>
   <p>{ts}Sender{/ts}: <code>{$from|escape}</code> &middot; {ts}Mode{/ts}: <strong>{$relayMode|escape}</strong></p>

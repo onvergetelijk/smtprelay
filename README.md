@@ -1,4 +1,4 @@
-# SMTP Relay (nl.onvergetelijk.smtprelay)
+# SMTP Relay (smtprelay)
 
 Send **large CiviMail mailings through a second SMTP route** - an SMTP relay or a bulk provider -
 while **all other mail keeps using your normal outbound route**: receipts, scheduled reminders,

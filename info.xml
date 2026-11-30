@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<extension key="nl.onvergetelijk.smtprelay" type="module">
+<extension key="smtprelay" type="module">
   <file>smtprelay</file>
   <name>SMTP Relay</name>
   <description>Send large CiviMail mailings through a second SMTP route (an SMTP relay or bulk provider) while all other mail keeps using the default outbound route. Rules, shadow mode, and authentication without credentials (IP), with a password, or by reusing the OAuth token of oauth_outgoing_mail.</description>
@@ -12,9 +12,9 @@
     </author>
   </authors>
   <urls>
-    <url desc="Main Extension Page">https://github.com/onvergetelijk/nl.onvergetelijk.smtprelay</url>
-    <url desc="Documentation">https://github.com/onvergetelijk/nl.onvergetelijk.smtprelay/blob/main/README.md</url>
-    <url desc="Support">https://github.com/onvergetelijk/nl.onvergetelijk.smtprelay/issues</url>
+    <url desc="Main Extension Page">https://github.com/onvergetelijk/smtprelay</url>
+    <url desc="Documentation">https://github.com/onvergetelijk/smtprelay/blob/main/README.md</url>
+    <url desc="Support">https://github.com/onvergetelijk/smtprelay/issues</url>
     <url desc="Licensing">https://www.gnu.org/licenses/agpl-3.0.html</url>
   </urls>
   <releaseDate>2026-11-15</releaseDate>

@@ -8,7 +8,7 @@ declare(strict_types = 1);
  */
 // Translatable through the extension domain; ts() works while the metadata loads, before the
 // extension's helper class is guaranteed to be available.
-$t = fn(string $text): string => ts($text, ['domain' => 'nl.onvergetelijk.smtprelay']);
+$t = fn(string $text): string => ts($text, ['domain' => 'smtprelay']);
 
 $base = [
   'group_name' => 'SMTP Relay Preferences',

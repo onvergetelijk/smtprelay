@@ -1,4 +1,4 @@
-Package: nl.onvergetelijk.smtprelay
+Package: smtprelay
 Copyright (C) 2026, Richard van Oosterhout <webteam@onvergetelijk.nl>
 Licensed under the GNU Affero Public License 3.0 (below).
 
